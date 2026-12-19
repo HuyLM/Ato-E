@@ -2,7 +2,7 @@
 
 File dùng lâu dài: luôn chứa bài soạn sẵn cho các buổi sắp tới, kèm đáp án. Học xong mỗi buổi, gia sư cập nhật file này theo đúng khuôn ở cuối file. Mang file này cùng `tien-do.md` và `audio-bai-tap-tiep-theo.html` sang tài khoản hay công cụ nào cũng dạy tiếp được, không cần gì từ tài khoản cũ.
 
-Cập nhật: 09/11/2026 · Hàng đợi: Buổi 5 (Đọc, gợi ý làm trước), Buổi 4 (Nghe, làm dở từ Phần 4, ~15 phút) + Buổi 6 (Nghe) làm liền trong buổi Nghe kế tiếp
+Cập nhật: 19/12/2026 · Hàng đợi: Buổi 4 (Nghe, làm dở từ Phần 4, ~15 phút) + Buổi 6 (Nghe) làm liền trong buổi kế tiếp; sau đó Buổi 7 (Đọc)
 
 > **Người học:** không cần đọc file này (có đáp án). Chỉ cần nhắn gia sư "Bắt đầu buổi học".
 
@@ -19,9 +19,9 @@ Cập nhật: 09/11/2026 · Hàng đợi: Buổi 5 (Đọc, gợi ý làm trư�
 
 | Buổi | Kỹ năng | Trọng tâm | Trạng thái |
 |---|---|---|---|
-| Buổi 5 | Đọc (GĐ2) | To + V đầu câu; câu hai tầng; email khung 4 câu hỏi; đếm từ lạ | Chờ làm — **gợi ý làm trước** (Đọc chưa học từ 18/10; đã 2 buổi Nghe liền 07/11, 09/11) |
-| Buổi 4 | Nghe (GĐ1) | -ed /t/ không nghe thành -s; -s thừa; can/can't; Lesson 24; chép chính tả giọng thật; kiểm tra nhanh 4 tuần | Làm dở (07/11 xong Phần 0–2; 09/11 xong Phần 3 trừ bước 5; còn Phần 4, 5 ~15 phút) |
+| Buổi 4 | Nghe (GĐ1) | -ed /t/ không nghe thành -s; -s thừa; can/can't; Lesson 24; chép chính tả giọng thật; kiểm tra nhanh 4 tuần | Làm dở — **gợi ý làm trước** (07/11 xong Phần 0–2; 09/11 xong Phần 3 trừ bước 5; còn Phần 4, 5 ~15 phút) |
 | Buổi 6 | Nghe (GĐ1) | Ôn 3 chỗ hụt Lesson 24; Lesson 28 nghe sâu; -ed "t" sau âm s (passed, practiced) | Chờ làm — làm ngay sau Phần 5 Buổi 4, cùng một buổi tối |
+| Buổi 7 | Đọc (GĐ2) | need to + V; "…," she added; from A to B; email: ASAP, hạn của ai, nêu đủ việc | Chờ làm — sau buổi Nghe |
 
 ---
 
@@ -215,240 +215,6 @@ Rồi chuyển sang Buổi 6 nếu người học còn sức; dừng thì cập 
 
 ---
 
-## Buổi 5 — Đọc (Giai đoạn 2)
-
-Trạng thái: Chờ làm · Đã làm đến: — · Soạn: 06/11/2026
-
-**Mục tiêu**
-
-1. Mẫu "To + V, …" đầu câu (18/10 sai 2/2).
-2. Câu hai tầng (said / say / think / added) trên câu mới, có cả kiểu "…," said Mai Tran.
-3. Email khung 4 câu hỏi: nêu lỗi cụ thể; ASAP; hạn của mình khác mốc của người khác; email FYI.
-4. Kiểm tra nhanh 4 tuần, phần Đọc: đếm từ lạ/100 từ.
-
-**Cần có:** bài đọc và email bên dưới (tự viết; công ty, người, game đều hư cấu); trang audio, mục Buổi 5, cho bước đọc to.
-
-| Phần | Phút | Nội dung |
-|---|---|---|
-| 0 | 3 | Anki |
-| 1 | 12 | To + V đầu câu: thử trước → giải thích → 6 câu |
-| 2 | 25 | Bài đọc "Small puzzle game gets a big update" (162 từ): lướt → từ lạ, đoán nghĩa → động từ chính → câu hỏi → đọc to |
-| 3 | 15 | 3 email, khung 4 câu hỏi, bấm giờ |
-| 4 | 5 | Tổng kết, chọn thẻ Anki |
-
-### Phần 0 — Anki (3 phút)
-
-**Gửi người học:**
-
-> Ôn Anki xong chưa? Báo mình số thẻ đã học và % nhớ đúng (nếu đã báo ở buổi Nghe trong tuần này thì bỏ qua).
-
-Từ 09/11: người học bỏ qua câu này 2 lần khi hỏi đầu buổi → tin nhắn đầu tiên vào thẳng Phần 1 Bước 1; hỏi câu Anki ở Phần 4 (Tổng kết).
-
-**Ghi vào tien-do.md:** cột Anki.
-
-### Phần 1 — To + V đầu câu (12 phút)
-
-**Bước 1 — Gửi người học** (thử trước, chưa giải thích):
-
-> Tìm **động từ chính** của câu này, và đoán nghĩa phần in đậm:
-> **To create a prefab**, drag the GameObject from the Hierarchy window into the Project window.
-
-**Đáp án:** động từ chính "drag". "To create a prefab" = "Để tạo prefab". Prefab, GameObject, Hierarchy, Project là tên trong Unity — giữ nguyên.
-
-**Bước 2 — Gửi người học** (sau khi chấm bước 1):
-
-> "To + V" đứng đầu câu nghĩa là "Để …" — nói mục đích, không phải động từ chính.
-> Cách làm: che phần "To + V …" đến dấu phẩy, rồi nhìn phần còn lại:
-> - Không có chủ ngữ → câu mệnh lệnh, động từ đầu tiên là động từ chính: "To save the level, **press** Control + S."
-> - Có chủ ngữ → động từ đi với chủ ngữ đó: "To save memory, Unity **loads** …"
->
-> Tìm động từ chính của 6 câu (chỉ ghi động từ):
-> 1. To test the game on your phone, connect the phone and click Build And Run.
-> 2. To make the game run faster, the team removed some particle effects.
-> 3. To save memory, Unity loads a scene only when the player opens it.
-> 4. To open the Console, select Window > General > Console.
-> 5. The script needs to check the save file before the level starts.
-> 6. To change the color of a button, you need to edit its Image component.
-
-**Đáp án (chỉ gia sư):**
-
-| Câu | Động từ chính | Vì sao | Bẫy |
-|---|---|---|---|
-| 1 | connect (và click) | Sau dấu phẩy không có chủ ngữ → mệnh lệnh; 2 động từ nối bằng and, chấp nhận "connect" hoặc "connect, click" | test, run |
-| 2 | removed | Sau dấu phẩy có chủ ngữ "the team" | make, run |
-| 3 | loads | Chủ ngữ Unity; "opens" thuộc mệnh đề "when the player opens it" | save, opens |
-| 4 | select | Mệnh lệnh | open |
-| 5 | needs | Không có To + V đầu câu; need to + V → động từ chính là need | check, starts |
-| 6 | need | Hai mẫu chồng nhau: "To change…" (để…) + "you need to edit" | change, edit |
-
-Chấm x/6 (cộng câu thử ở bước 1). Đạt: ≥ 5/6. Dưới 5 → buổi Đọc sau mở đầu lại bằng 4 câu kiểu này.
-
-**Ghi vào tien-do.md:** To + V x/6, động từ chọn sai.
-
-### Phần 2 — Bài đọc (25 phút)
-
-**Bước 1 — Gửi người học:**
-
-> Đọc lướt 2 phút, chưa tra từ. Rồi ghi ý chính 1–2 câu tiếng Việt.
->
-> **Small puzzle game gets a big update**
->
-> Kite Bay Studio, a small game company in Da Nang, released a big update for its sorting game Tidy Shelf last week. The game is free to play. It makes money from ads.
->
-> The studio said the update has 200 new levels and a new event every weekend. To make the game easier for new players, the team also changed the first 20 levels. "Many players stopped at level 15 because it was too hard," said Mai Tran, the lead designer. "We think shorter levels will keep them in the game."
->
-> The early numbers look good. Daily players went from 30,000 to 45,000 in five days. However, some players are not happy. They say the game now shows too many ads after each level.
->
-> Mai Tran said the team will look into the problem. "We need to find the right balance," she added. "If players leave, the ads do not help anyone." The studio plans to release a smaller update next month.
-
-**Đáp án ý chính:** Studio nhỏ Kite Bay (Đà Nẵng) ra bản cập nhật lớn cho game Tidy Shelf: thêm 200 màn và event mỗi cuối tuần, làm 20 màn đầu dễ hơn. Người chơi mỗi ngày tăng từ 30.000 lên 45.000, nhưng một số người chê quá nhiều quảng cáo; nhóm sẽ xem xét. Chấm đúng / gần đúng / sai; chỉ ra chỗ suy rộng nếu có.
-
-**Bước 2 — Gửi người học:**
-
-> Đọc kỹ lại. (1) Liệt kê các từ, cụm bạn chưa biết, mỗi cái kèm đoán nghĩa. (2) Đoán nghĩa thêm 6 cụm sau theo ngữ cảnh: makes money from ads · lead designer · keep them in the game · early numbers · look into the problem · the right balance
-
-**Đáp án 6 cụm:**
-
-- makes money from ads — kiếm tiền từ quảng cáo
-- lead designer — nhà thiết kế chính, trưởng nhóm thiết kế (lead = phụ trách, dẫn đầu)
-- keep them in the game — giữ chân người chơi ở lại với game
-- early numbers — số liệu ban đầu (mấy ngày đầu sau bản cập nhật)
-- look into the problem — xem xét, tìm hiểu vấn đề (phrasal verb hay gặp trong email)
-- the right balance — sự cân bằng hợp lý (ở đây: giữa quảng cáo và trải nghiệm người chơi)
-
-**Đếm từ lạ:** bài dài 162 từ. Từ lạ/100 từ = số từ, cụm người học liệt kê (không tính từ thông dụng) ÷ 162 × 100. Ghi vào cột "Từ lạ / 100 từ" kèm chú thích "bài tự viết, tương đương BNE Level 2 — kiểm tra nhanh lần 1".
-
-**Bước 3 — Gửi người học:**
-
-> Tìm động từ chính của cả câu (chỉ ghi động từ):
-> 1. The studio said the update has 200 new levels and a new event every weekend.
-> 2. To make the game easier for new players, the team also changed the first 20 levels.
-> 3. "Many players stopped at level 15 because it was too hard," said Mai Tran, the lead designer.
-> 4. They say the game now shows too many ads after each level.
-> 5. "We need to find the right balance," she added.
-
-**Đáp án:**
-
-| Câu | Động từ chính | Vì sao |
-|---|---|---|
-| 1 | said | Tầng ngoài; "has" thuộc nội dung được nói |
-| 2 | changed | Sau dấu phẩy có chủ ngữ "the team"; "make" thuộc phần "To make…" |
-| 3 | said | Tầng ngoài, đứng sau lời trích dẫn (kiểu báo chí: "…," said Mai Tran); "stopped", "was" thuộc lời trích dẫn |
-| 4 | say | Tầng ngoài; "shows" thuộc nội dung |
-| 5 | added | Tầng ngoài; bên trong lời trích dẫn thì động từ chính là need |
-
-Chấm x/5. Câu 3 khó nhất.
-
-**Bước 4 — Gửi người học:**
-
-> 5 câu hỏi (trả lời ngắn bằng tiếng Việt):
-> 1. Tidy Shelf kiếm tiền bằng cách nào?
-> 2. Vì sao nhóm thay đổi 20 màn đầu?
-> 3. Hiện nay mỗi ngày có khoảng bao nhiêu người chơi?
-> 4. Một số người chơi không vui vì điều gì?
-> 5. Đúng hay sai: "Nhóm đã giảm số quảng cáo." Vì sao?
-
-**Đáp án:**
-
-1. Từ quảng cáo; game miễn phí.
-2. Để game dễ hơn với người chơi mới — nhiều người bỏ ở màn 15 vì quá khó.
-3. 45.000 (tăng từ 30.000 trong 5 ngày). Bẫy from A to B: số sau "to" là số mới.
-4. Game hiện quá nhiều quảng cáo sau mỗi màn.
-5. Sai — nhóm mới nói sẽ xem xét ("will look into the problem"); bài không nói đã giảm. Câu này kiểm tra lỗi suy rộng.
-
-Chấm x/5.
-
-**Bước 5 — Gửi người học:**
-
-> Mở trang audio, mục **Buổi 5 · Phần 2**: nghe bài 1 lần, rồi đọc to cả bài theo audio (có thể bấm Chậm 0.8×). Xong báo mình: chỗ nào đọc vấp?
-
-**Cách chấm:** không chấm điểm; ghi "đã đọc to" và các từ đọc vấp.
-
-**Ghi vào tien-do.md:** ý chính, từ lạ/100 từ, cụm x/6, động từ chính x/5, câu hỏi x/5.
-
-### Phần 3 — Email, khung 4 câu hỏi (15 phút)
-
-Gửi từng email một; mỗi email người học tự bấm giờ.
-
-**Email 1 — Gửi người học:**
-
-> Bấm giờ. Đọc email rồi trả lời 4 câu: Ai gửi? Họ muốn gì? Hạn khi nào? Mình cần làm gì? Thêm 1 câu: động từ chính của "To check it on your side, use build 1.4.2 and turn on test ads." là gì?
->
-> **From:** Linh Pham (Producer, Bluefin Games)
-> **Subject:** Crash after rewarded ad
->
-> Hi Ato,
-> QA found a crash on some Android phones. When players watch a rewarded ad and then tap "Claim", the game closes. It happens about 1 in 5 times on the Samsung Galaxy A12.
-> This is a blocker for the release, so please look into it ASAP.
-> To check it on your side, use build 1.4.2 and turn on test ads.
-> Thanks,
-> Linh
-
-**Đáp án:**
-
-- Ai gửi: Linh Pham, Producer của Bluefin Games (publisher).
-- Muốn gì: sửa lỗi crash — trên một số máy Android, xem quảng cáo có thưởng rồi bấm "Claim" thì game tắt; khoảng 1/5 lần trên Samsung Galaxy A12. Phải nêu đủ máy nào, thao tác nào, tần suất (lỗi cũ: ghi chung chung "sửa lỗi game").
-- Hạn: ASAP — càng sớm càng tốt; đây là blocker (lỗi chặn bản phát hành). Không phải "trước khi phát hành" (lỗi cũ).
-- Mình cần làm gì: kiểm tra bằng build 1.4.2 với test ads, tìm nguyên nhân, sửa.
-- Câu thêm: use (và turn on). Bẫy: check.
-
-**Email 2 — Gửi người học:**
-
-> Bấm giờ. Vẫn 4 câu hỏi như trên.
->
-> **From:** Hoa (Artist)
-> **Subject:** FYI – summer event skins
->
-> Hi all,
-> FYI: the new skins for the summer event are in the shared folder now. Minh said the last two skins are not final yet. He thinks he can finish them by Thursday.
-> No action needed for now. I'll let you know when everything is ready.
-> Best,
-> Hoa
-
-**Đáp án:**
-
-- Ai gửi: Hoa, họa sĩ (gửi cả nhóm).
-- Muốn gì: báo tin (FYI) — skin mới cho event mùa hè đã có trong thư mục chung; 2 skin cuối chưa phải bản cuối.
-- Hạn: không có hạn cho mình. "by Thursday" là dự kiến của Minh cho 2 skin cuối — mốc của người khác.
-- Mình cần làm gì: chưa cần làm gì ("No action needed"); chờ Hoa báo khi xong hết.
-- Bẫy: hạn của người khác; email FYI. Hai câu hai tầng: "Minh said…", "He thinks…".
-
-**Email 3 — Gửi người học:**
-
-> Bấm giờ. 4 câu hỏi như trên.
->
-> **From:** Ken Sato (Live Ops Manager, Bluefin Games)
-> **Subject:** Day-7 reward test
->
-> Hello Ato,
-> We want to test a new reward in the daily event. On day 7, players should get 3 boosters rather than 100 coins.
-> Could you send us a new build by Friday EOD? We need to start the A/B test on Monday.
-> Let me know if you have any questions.
-> Regards,
-> Ken
-
-**Đáp án:**
-
-- Ai gửi: Ken Sato, Live Ops Manager của Bluefin Games.
-- Muốn gì: đổi phần thưởng ngày 7 của event hằng ngày thành 3 booster thay vì 100 coin ("rather than"); gửi build mới.
-- Hạn: hết ngày làm việc thứ Sáu (Friday EOD). Thứ Hai là ngày họ bắt đầu A/B test — mốc của họ, không phải hạn của mình.
-- Mình cần làm gì: sửa phần thưởng ngày 7 → build → gửi trước khi hết thứ Sáu.
-- Từ có thể mới: A/B test (thử nghiệm chia người chơi thành 2 nhóm để so sánh); live ops (vận hành game sau khi phát hành: event, phần thưởng).
-
-**Cách chấm Phần 3:** 4 ý/email, tổng x/12; số phút mỗi email (mục tiêu dưới 3 phút). Khi 2 buổi Đọc liên tiếp đạt ≥ 11/12 và dưới 3 phút/email → buổi Đọc sau làm thử thách cuối GĐ2: 5 email mới chưa từng thấy.
-
-**Ghi vào tien-do.md:** email x/12, phút/email, ý sai.
-
-### Phần 4 — Tổng kết (5 phút)
-
-Gia sư gửi bảng kết quả: To + V x/6 · bài đọc (ý chính, từ lạ/100 từ, cụm x/6, động từ chính x/5, câu hỏi x/5) · email x/12, phút/email.
-
-Gợi ý Anki (kiểu "TA – Từ vựng (đọc)"): look into, lead designer, the right balance, make money from, A/B test, live ops, No action needed, 1 câu To + V mà người học chọn sai. Người học chọn.
-
-Rồi cập nhật tien-do.md và file này.
-
----
-
 ## Buổi 6 — Nghe (Giai đoạn 1)
 
 Trạng thái: Chờ làm · Đã làm đến: — · Soạn: 09/11/2026
@@ -559,6 +325,156 @@ Rồi cập nhật tien-do.md và file này.
 
 ---
 
+## Buổi 7 — Đọc (Giai đoạn 2)
+
+Trạng thái: Chờ làm · Đã làm đến: — · Soạn: 19/12/2026
+
+**Mục tiêu**
+
+1. need to / want to / have to + V: động từ chính là need / want / have (19/12 sai 2/2); kiểm tra lại To + V đầu câu khi chưa nhắc.
+2. "…," he added: added = nói thêm, là động từ chính (19/12 sai).
+3. Số: from A to B, "a day" / "daily" = mỗi ngày (19/12 trả lời 6k–9k thay vì 45.000).
+4. Email: ASAP là hạn; mốc của ai; nêu đủ việc chính, máy, tần suất (19/12 được 8/12).
+
+**Cần có:** bài đọc và email bên dưới (tự viết; công ty, người, game đều hư cấu). Không bắt buộc trang audio.
+
+| Phần | Phút | Nội dung |
+|---|---|---|
+| 1 | 10 | 7 câu tìm động từ chính, không nhắc quy tắc trước |
+| 2 | 22 | Bài đọc "Puzzle studio tests fewer ads" (135 từ) |
+| 3 | 15 | 3 email, khung 4 câu hỏi, bấm giờ |
+| 4 | 5 | Tổng kết, chọn thẻ Anki |
+
+Bản ngắn ~20 phút: Phần 1 + Phần 3. Bước đọc to còn thiếu của Buổi 5 (trang audio, mục Buổi 5 · Phần 2) chỉ gợi ý làm thêm, không bắt buộc.
+
+### Phần 1 — Động từ chính (10 phút)
+
+**Gửi người học:**
+
+> Tìm động từ chính của cả câu (chỉ ghi động từ):
+> 1. To hide the panel, uncheck the box next to its name.
+> 2. You have to restart the Editor after the update.
+> 3. To fix the bug, Minh changed two lines of code.
+> 4. QA wants to test the new build today.
+> 5. "The icons look too small on tablets," she added.
+> 6. To send the build, you need to upload it to the shared folder.
+> 7. Hoa thinks the new colors are easier to see.
+
+**Đáp án (chỉ gia sư):**
+
+| Câu | Động từ chính | Bẫy |
+|---|---|---|
+| 1 | uncheck | hide |
+| 2 | have (have to) | restart |
+| 3 | changed | fix |
+| 4 | wants | test |
+| 5 | added | look |
+| 6 | need | send, upload |
+| 7 | thinks | are, see |
+
+Đạt: ≥ 6/7. Câu sai → nhắc: động từ ngay sau "to" không làm động từ chính; người nói + said / added / thinks là tầng ngoài.
+
+**Ghi vào tien-do.md:** x/7; To + V (câu 1, 3, 6), need/want/have to (câu 2, 4, 6), hai tầng (câu 5, 7).
+
+### Phần 2 — Bài đọc (22 phút)
+
+**Bước 1 — Gửi người học:**
+
+> Đọc lướt 2 phút, chưa tra từ. Rồi ghi ý chính 1–2 câu tiếng Việt: ai làm gì, kết quả ra sao, sắp tới thế nào.
+>
+> **Puzzle studio tests fewer ads**
+>
+> Red Lantern Games, a small studio in Hue, changed the ads in its sorting game Box Garden this month. Before the change, players saw an ad after every level. Now they see one after every three levels.
+>
+> The studio said many players left the game in the first week. To keep them longer, the team removed many of the ads. "We had to try something new," said Nam Le, the producer. "We lost some money at first," he added.
+>
+> The test ran for two weeks. Average play time went from 12 to 18 minutes a day. Money from ads fell by 10 percent, but more players bought coins.
+>
+> Nam Le thinks the result is good, but he wants to wait before making a final decision. The team will look into the numbers again in January.
+
+**Đáp án ý chính:** Studio nhỏ Red Lantern (Huế) giảm quảng cáo trong Box Garden để giữ người chơi. Sau 2 tuần thử: thời gian chơi tăng, tiền quảng cáo giảm nhẹ nhưng nhiều người mua coin hơn. Chưa quyết định cuối, tháng 1 xem lại số liệu.
+
+**Bước 2 — Gửi người học:**
+
+> (1) Liệt kê từ, cụm chưa biết, kèm đoán nghĩa. (2) Đoán nghĩa 5 cụm: at first · average play time · fell by 10 percent · a final decision · look into the numbers
+
+**Đáp án:** at first — lúc đầu · average play time — thời gian chơi trung bình · fell by 10 percent — giảm 10% · a final decision — quyết định cuối cùng · look into the numbers — xem xét lại số liệu (ôn look into, 19/12 đoán "xử lý"). Từ lạ/100 từ = số cụm ÷ 135 × 100.
+
+**Bước 3 — Gửi người học:**
+
+> Trả lời ngắn bằng tiếng Việt:
+> 1. Trước khi thay đổi, bao lâu người chơi gặp quảng cáo một lần? Còn bây giờ?
+> 2. Vì sao nhóm bỏ bớt quảng cáo?
+> 3. Hiện nay mỗi người chơi trung bình bao nhiêu phút một ngày?
+> 4. Tiền từ quảng cáo thay đổi thế nào?
+> 5. Đúng hay sai: "Nhóm đã quyết định giữ cách mới." Vì sao?
+> 6. Động từ chính của câu: "We lost some money at first," he added.
+
+**Đáp án:** 1. Sau mỗi màn; nay cứ 3 màn một lần. 2. Để giữ người chơi lâu hơn, vì nhiều người bỏ trong tuần đầu. 3. 18 phút (bẫy: 12, hoặc chia cho 2 tuần). 4. Giảm 10% (không phải còn 10%). 5. Sai — Nam Le muốn chờ, chưa quyết định cuối. 6. added.
+
+**Ghi vào tien-do.md:** ý chính, từ lạ/100 từ, cụm x/5, câu hỏi x/6.
+
+### Phần 3 — Email, khung 4 câu hỏi (15 phút)
+
+Gửi từng email một, nhắc ghi số phút (19/12 không báo).
+
+**Email 1 — Gửi người học:**
+
+> Bấm giờ. Ai gửi? Họ muốn gì? Hạn khi nào? Mình cần làm gì?
+>
+> **From:** Linh Pham (Producer, Bluefin Games)
+> **Subject:** Black screen on iPad
+>
+> Hi Ato,
+> QA found a problem in build 1.5.0. When players open the shop and then rotate the device, the screen turns black. It happens about 1 in 3 times on the iPad 9.
+> Can you send us a fix ASAP? We want to submit the game to the App Store on Wednesday.
+> Thanks,
+> Linh
+
+**Đáp án:** Linh Pham, Producer. Muốn bản sửa lỗi màn hình đen: iPad 9, mở shop rồi xoay máy, khoảng 1/3 lần, build 1.5.0. Hạn: ASAP; thứ Tư là ngày họ nộp lên App Store (mốc của họ, nên phải xong trước đó). Cần làm: tìm nguyên nhân, sửa, gửi bản sửa. Thiếu máy, thao tác hoặc tần suất → nửa điểm ý 2.
+
+**Email 2 — Gửi người học:**
+
+> Bấm giờ. 4 câu hỏi như trên.
+>
+> **From:** Ken Sato (Live Ops Manager, Bluefin Games)
+> **Subject:** New date for the winter event
+>
+> Hello Ato,
+> The winter event will start on January 12 rather than January 5. The art team needs to finish the new icons first, and they will send them to you by Tuesday.
+> Please add the icons to the game and send us a build by Thursday EOD.
+> Regards,
+> Ken
+
+**Đáp án:** Ken Sato. Báo event dời sang 12/1 thay vì 5/1, và nhờ thêm icon, gửi build. Hạn của mình: hết ngày thứ Năm. Thứ Ba là hạn của nhóm art; 12/1 là ngày event bắt đầu. Cần làm: nhận icon, thêm vào game, gửi build.
+
+**Email 3 — Gửi người học:**
+
+> Bấm giờ. 4 câu hỏi như trên.
+>
+> **From:** Minh (Developer)
+> **Subject:** FYI – build server
+>
+> Hi all,
+> FYI: the build server will be off on Saturday from 9 to 11 a.m. I need to update it. Hoa asked me to do it before Monday.
+> If you need a build this weekend, please make it on Friday.
+> Best,
+> Minh
+
+**Đáp án:** Minh, gửi cả nhóm. Báo server build tắt thứ Bảy 9–11 giờ sáng để cập nhật. Không có hạn chung cho mình; "before Monday" là hạn của Minh. Chỉ khi cần build cuối tuần thì làm build vào thứ Sáu.
+
+**Cách chấm Phần 3:** 4 ý/email, tổng x/12; số phút mỗi email (mục tiêu dưới 3 phút). Khi 2 buổi Đọc liên tiếp đạt ≥ 11/12 và dưới 3 phút/email → buổi Đọc sau làm thử thách cuối GĐ2: 5 email mới chưa từng thấy.
+
+**Ghi vào tien-do.md:** email x/12, phút/email, ý sai.
+
+### Phần 4 — Tổng kết (5 phút)
+
+Gia sư gửi bảng kết quả. Gợi ý Anki: các mục Buổi 5 đang chờ (tien-do.md mục 7) và at first, average, fell by 10 percent, a final decision. Người học chọn. Hỏi Anki 1 câu ngắn: tuần này có ôn không?
+
+Rồi cập nhật tien-do.md và file này.
+
+---
+
 ## Cập nhật file này sau mỗi buổi
 
 1. **Buổi vừa học xong:** thêm 1 dòng vào "Tài liệu đã dùng", rồi xóa nội dung chi tiết của buổi đó khỏi file (kết quả đã nằm trong tien-do.md). **Làm dở:** sửa dòng "Trạng thái" thành "Làm dở · Đã làm đến: Phần …, bước …" và giữ nguyên nội dung.
@@ -612,8 +528,8 @@ Bài Nghe có audio tự tạo: thêm phần tương ứng vào khối "Spec aud
 **Đọc**
 
 - Breaking News English Level 2 (https://breakingnewsenglish.com/news_levels.html), chọn chủ đề công nghệ, kinh doanh, game; audio của bài ở trang riêng đuôi -2l.html. Quá 10 từ lạ/100 từ → Level 1.
-- Email tự viết, publisher hư cấu "Bluefin Games": đã dùng 6 (3 ở Buổi 3, 3 ở Buổi 5). Tình huống chưa dùng: mời họp, đổi hạn chót, feedback về độ khó màn chơi, yêu cầu gửi số liệu, chat ngắn có viết tắt (FYI, ETA, TBD, WIP, LGTM).
-- Thử thách cuối GĐ2: 5 email mới chưa từng thấy, khi đủ điều kiện ở Phần 3 Buổi 5.
+- Email tự viết, publisher hư cấu "Bluefin Games": đã dùng 6 (3 ở Buổi 3, 3 ở Buổi 5), 3 đã soạn cho Buổi 7 (lỗi iPad, đổi ngày event, FYI server). Tình huống chưa dùng: mời họp, feedback về độ khó màn chơi, yêu cầu gửi số liệu, chat ngắn có viết tắt (ETA, TBD, WIP, LGTM).
+- Thử thách cuối GĐ2: 5 email mới chưa từng thấy, khi đủ điều kiện ở Phần 3 Buổi 7.
 - Chuẩn bị GĐ3: câu kiểu Unity Manual (To + V, câu bị động "is called", "has been deprecated").
 
 ## Tài liệu đã dùng
@@ -625,6 +541,7 @@ Bài Nghe có audio tự tạo: thêm phần tương ứng vào khối "Spec aud
 | 11/10/2026 | Buổi 1 — Đọc | Breaking News English Level 2 "Google Earth flight simulator" | Level 2 vừa sức |
 | 16/10/2026 | Buổi 2 — Nghe | Trang đề Buổi 2: 14 câu luyện tai + 6 câu chép chính tả giọng máy; video IPA; VOA Let's Learn English Level 1 – Lesson 1 | Lesson 1 quá dễ (hiểu trên 90%) |
 | 17–18/10/2026 | Buổi 3 — Đọc | Breaking News English Level 2 "Toys R Us to open 120 new stores in USA"; 3 email Bluefin Games (email 1 có "They said…"; email 2 báo lỗi + ASAP + To + V; email 3 hạn Tuesday EOD khác ngày 21/10 của publisher); 6 câu tìm động từ chính | Làm trong chat |
+| 19/12/2026 | Buổi 5 — Đọc | 7 câu To + V / need to; bài tự viết "Small puzzle game gets a big update" (162 từ); 3 email Bluefin Games (crash sau rewarded ad + ASAP; FYI skin mùa hè; A/B test quà ngày 7, hạn Friday EOD) | Làm trong chat; bỏ bước đọc to, audio vẫn giữ trên trang |
 
 ## Spec audio
 
